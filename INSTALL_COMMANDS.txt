@@ -1,0 +1,60 @@
+=================================================================
+STUDENT MANAGEMENT SYSTEM - INSTALLATION COMMANDS
+=================================================================
+
+SERVER IS RUNNING!
+Visit: http://localhost:8000/check.php
+
+=================================================================
+STEP 1: INSTALL DEPENDENCIES
+=================================================================
+
+Open a NEW Command Prompt and run:
+
+cd C:\Users\a\Herd\students\Student_unity
+composer install
+
+If that fails, try:
+composer install --ignore-platform-reqs --no-scripts
+
+=================================================================
+STEP 2: AFTER COMPOSER INSTALL SUCCEEDS
+=================================================================
+
+php artisan key:generate
+php artisan migrate
+
+=================================================================
+STEP 3: INSTALL AUTHENTICATION (LARAVEL BREEZE)
+=================================================================
+
+composer require laravel/breeze --dev
+php artisan breeze:install blade
+npm install
+npm run build
+php artisan migrate
+
+=================================================================
+STEP 4: ACCESS YOUR APPLICATION
+=================================================================
+
+http://localhost:8000
+
+=================================================================
+TROUBLESHOOTING
+=================================================================
+
+If composer install keeps failing:
+1. Check your internet connection
+2. Try a different network (mobile hotspot)
+3. Start Laravel Herd application instead
+4. Visit http://localhost:8000/check.php for diagnostics
+
+=================================================================
+ALTERNATIVE: USE LARAVEL HERD
+=================================================================
+
+1. Start "Laravel Herd" from Windows Start menu
+2. Access: http://student-unity.test
+
+=================================================================
